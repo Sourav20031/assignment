@@ -1,0 +1,146 @@
+# 🔱 Sales Mastery — Premium Sales Training Landing Page
+
+A production-ready, pixel-perfect replication of a premium, high-ticket sales training landing page built with modern web technologies. Designed with a dark luxury aesthetic, interactive elements, and smooth micro-animations.
+
+[![Next.js](https://img.shields.io/badge/Next.js-15-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4.x-38B2AC?style=for-the-badge&logo=tailwind-css)](https://tailwindcss.com/)
+[![Framer Motion](https://img.shields.io/badge/Framer_Motion-11.x-purple?style=for-the-badge&logo=framer)](https://www.framer.com/motion/)
+
+---
+
+## 🌌 Theme & Aesthetics
+
+The landing page implements a high-converting, **Dark Luxury Theme**:
+* **Refined Palette**: Deep charcoal and black backgrounds (`#060612`), vibrant amber/orange highlights (`#f97316`), and ambient purple glows (`#7c3aed`).
+* **Glassmorphic Accents**: Semi-transparent components with fine borders (`border-white/10`) and backdrop blurs (`backdrop-blur-md`).
+* **Polished Micro-Animations**: Smooth, lightweight spring hover animations (restricted to scale `1.02` for premium feel) and viewport-triggered counters.
+
+---
+
+## ⚡ Core Sections & Features
+
+The page comprises **12 key sections**, each designed for maximum conversion:
+
+1. 🧭 **Navbar**: Slim glassmorphic header pill featuring absolute center alignment and a clean, direct text-based Call to Action.
+2. 🚀 **Hero Section**: High-impact layout with badge highlights, primary CTA with rounded-xl corners, and social proof tags.
+3. 📊 **Statistics**: Dynamic count-up counter component demonstrating student success metrics.
+4. 🎥 **Video Showcase**: Clean embedded video preview component with a custom hover-animating play button.
+5. 🛡️ **Features / Core Pillars**: Organized modular grid details the program's primary learning tracks.
+6. 💬 **Testimonials**: Interactive touch-responsive carousel showcasing student reviews (powered by Embla).
+7. 📅 **Timeline / Syllabus**: Clean step-by-step layout detailing the 21-day roadmap.
+8. 🎓 **Mentors**: Profiles highlighting the elite sales pioneers guiding the cohorts.
+9. 🏷️ **Choose Your Path (Pricing)**: Elegant pricing tier cards highlighting program features, pricing, and active discounts.
+10. 🤝 **Community Section**: Results feed with simulated student posts and real-world results.
+11. ❓ **FAQ**: Smooth, animated custom accordion answering core program questions.
+12. 🏁 **Footer CTA**: Focused final conversion section with legal links, social links, and email subscription.
+
+---
+
+## 📁 Directory Structure
+
+```
+src/
+├── app/
+│   ├── layout.tsx         # Root layout (metadata, fonts, SEO)
+│   ├── page.tsx           # Page composer with dynamically loaded sections
+│   └── globals.css        # Main stylesheet, custom colors & gradient animations
+├── components/
+│   ├── navbar/            # Pill navigation component
+│   ├── hero/              # Landing hero header
+│   ├── statistics/        # Stats counter & charts
+│   ├── video/             # Promo video preview
+│   ├── features/          # Core values grid
+│   ├── testimonials/      # Testimonials slider
+│   ├── timeline/          # Program syllabus timeline
+│   ├── mentor/            # Mentor section grid
+│   ├── pricing/           # Pricing plans & checkout buttons
+│   ├── community/         # Social proof feed
+│   ├── faq/               # Accordion-style FAQ component
+│   ├── footer/            # Bottom CTA & social handles
+│   └── shared/            # Reusable wrapper components & background glows
+├── data/                  # Source-of-truth data arrays for easy updates
+│   ├── navigation.ts
+│   ├── statistics.ts
+│   ├── features.ts
+│   ├── testimonials.ts
+│   ├── timeline.ts
+│   ├── mentors.ts
+│   ├── pricing.ts
+│   ├── community.ts
+│   └── faq.ts
+├── lib/                   # Utility helpers (cn class merger)
+└── types/                 # TypeScript type interfaces
+```
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- **Node.js** 18.17.0+
+- **npm** 9+
+
+### Installation
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/shashibhushan21/New-assignment.git
+   cd sales-mastery
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+3. **Start the local development server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:3000](http://localhost:3000) in your web browser.
+
+4. **Compile for production:**
+   ```bash
+   npm run build
+   npm run start
+   ```
+
+---
+
+## ⚙️ Customization Guide
+
+### 1. Modifying Text & Media
+All copy is completely decoupled from UI code. To update text content, pricing plans, mentor cards, or FAQ lists, modify the corresponding data files in `src/data/`.
+
+For example, to update the FAQ questions:
+* Open `src/data/faq.ts` and modify the array items.
+
+### 2. Updating Color Schemes
+To update background gradients, main action colors, or accent glows, adjust the tailwind-friendly custom CSS variables defined at the top of `src/app/globals.css`:
+```css
+:root {
+  --background: 240 10% 3.9%;
+  --foreground: 0 0% 98%;
+  --primary: 24.6 95% 53.1%;   /* Orange action color */
+  --accent: 262.1 83.3% 57.8%; /* Glow colors & highlights */
+}
+```
+
+---
+
+## 🛠 Tech Stack
+
+* **Framework**: [Next.js 15](https://nextjs.org/) (App Router)
+* **Language**: [TypeScript](https://www.typescriptlang.org/)
+* **CSS Framework**: [Tailwind CSS v4](https://tailwindcss.com/)
+* **Animation Library**: [Framer Motion](https://www.framer.com/motion/)
+* **Carousel Engine**: [Embla Carousel](https://www.embla-carousel.com/)
+* **Icon Library**: [Lucide React](https://lucide.dev/)
+
+---
+
+## 📄 License
+
+This repository is licensed under the [MIT License](LICENSE). Feel free to use it for personal and commercial projects.
